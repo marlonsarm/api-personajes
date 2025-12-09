@@ -1,0 +1,15 @@
+<div class="detail" *ngIf="character">
+
+  <img class="photo" [src]="character.image">
+
+  <div class="info">
+    <h1>{{ character.name }}</h1>
+
+    <p><strong>Estado:</strong> {{ character.status }}</p>
+    <p><strong>Especie:</strong> {{ character.species }}</p>
+    <p><strong>Tipo:</strong> {{ character.type || 'No especificado' }}</p>
+    <p><strong>Origen:</strong> {{ character.origin?.name }}</p>
+    <p><strong>Ubicación:</strong> {{ character.location?.name }}</p>
+  </div>
+
+</div>

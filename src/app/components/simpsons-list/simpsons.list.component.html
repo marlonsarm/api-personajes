@@ -1,0 +1,13 @@
+<h1>Personajes — Los Simpsons</h1>
+
+<div class="cards">
+  <div class="card" *ngFor="let c of characters" [routerLink]="['/simpsons', c.id]">
+
+    <!-- INTELIGENCIA PARA CARGAR IMÁGENES -->
+    <img [src]="c.image || c.Image || c.img || c.imageUrl" alt="{{ c.name }}">
+
+    <h3>{{ c.name }}</h3>
+
+    <p *ngIf="c.voice">Voz: {{ c.voice }}</p>
+  </div>
+</div>

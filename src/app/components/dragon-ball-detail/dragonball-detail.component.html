@@ -1,0 +1,22 @@
+<div class="detail-container" *ngIf="character">
+
+  <div class="detail-card">
+    
+    <img [src]="character.image" alt="" class="detail-img">
+
+    <div class="detail-info">
+      <h2 class="detail-name">{{ character.name }}</h2>
+      <p><strong>Raza:</strong> {{ character.race }}</p>
+      <p><strong>Género:</strong> {{ character.gender }}</p>
+      <p><strong>Rol:</strong> {{ character.role }}</p>
+      <p><strong>Planeta:</strong> {{ character.originPlanet }}</p>
+    </div>
+  </div>
+
+ <button class="btn-back" (click)="goBack()">
+  ← Regresar
+</button>
+
+
+</div>
+

@@ -1,0 +1,12 @@
+<div class="detail" *ngIf="character">
+  <img class="photo" [src]="character.image" alt="{{ character.name }}">
+  <div class="info">
+    <h1>{{ character.name }}</h1>
+    <p *ngIf="character.voice"><strong>Voz:</strong> {{ character.voice }}</p>
+    <p *ngIf="character.origin"><strong>Origen:</strong> {{ character.origin }}</p>
+    <p *ngIf="character.description"><strong>Descripción:</strong> {{ character.description }}</p>
+    <!-- fallback: mostrar todos los campos adicionales -->
+    <div *ngIf="!character.description">
+    </div>
+  </div>
+</div>

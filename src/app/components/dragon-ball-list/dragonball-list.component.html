@@ -1,0 +1,16 @@
+<h2 class="title">Personajes Dragon Ball</h2>
+
+<div class="cards-container">
+  <div
+    class="card"
+    *ngFor="let p of characters"
+    [routerLink]="['/dragonball', p.id]"
+  >
+    <img [src]="p.image" alt="personaje" class="card-img">
+    
+    <div class="card-info">
+      <h3 class="card-name">{{ p.name }}</h3>
+      <p class="card-race">{{ p.race }}</p>
+    </div>
+  </div>
+</div>
